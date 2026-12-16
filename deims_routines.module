@@ -104,7 +104,7 @@ function deims_routines_entity_presave(Drupal\Core\Entity\EntityInterface $entit
 	// only called when nodes are saved
 	if ($entity->getEntityTypeId() == 'node') {
 
-		$allowed_content_types = array("dataset", "activity", "observation_location", "sensor");
+		$allowed_content_types = array("activity", "observation_location", "sensor");
 		$current_content_type = $entity->bundle();
 		
 		// save UUIDs from Drupal internal fields to materialised field
